@@ -1,0 +1,7 @@
+ID: 4 | Name: Casio ABL | Price: 150.0 | type: Vintage
+ID: 6 | Name: Casio G-Shock | Price: 400.0 | type: Electronic sport
+ID: 3 | Name: Orient Contemporary | Price: 750.0 | type: Open-heart 
+ID: 7 | Name: Raymond Weil Freelancer | Price: 5200.0 | type: Open-heart
+ID: 5 | Name: Raymond Weil Maestro | Price: 3300.0 | type: Moonphase
+ID: 1 | Name: Seiko 5 Sports | Price: 660.0 | type: Diving 
+ID: 2 | Name: Tissot Seastar 1000 m | Price: 1590.0 | type: Diving 
